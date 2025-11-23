@@ -53,6 +53,8 @@ API REST Node.js yang tangguh untuk sistem autentikasi, otorisasi, dan kontrol a
 ### Warframe/Mockup 3
 ![Warframe/Mockup 3](https://raw.githubusercontent.com/darojatajat62/backend-tes/main/images/mockup3.png)
 
+### Dokumentasi Rest Api
+[Dokumentasi Rest Api](https://raw.githubusercontent.com/darojatajat62/backend-tes/main/images/dokumentasi.png)
 ---
 
 ## 🛠️ Prasyarat
@@ -100,7 +102,5 @@ npm run dev
 Menjalankan Server
 http://localhost:3000
 
-Dokumentasi REST API
-[Dokumentasi Rest Api](https://raw.githubusercontent.com/darojatajat62/backend-tes/main/images/dokumentasi.png)
-
+Menjalankan Dokumentasi REST API
 http://localhost:3000/api-docs
