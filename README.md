@@ -48,10 +48,10 @@ API REST Node.js yang tangguh untuk sistem autentikasi, otorisasi, dan kontrol a
 ![Warframe/Mockup 1](https://raw.githubusercontent.com/darojatajat62/backend-tes/main/images/mockup1.png)
 
 ### Warframe/Mockup 2
-![Warframe/Mockup 2](https://raw.githubusercontent.com/username-anda/backend-tes/main/images/mockup2.png)
+![Warframe/Mockup 2](https://raw.githubusercontent.com/darojatajat62/backend-tes/main/images/mockup2.png)
 
 ### Warframe/Mockup 3
-![Warframe/Mockup 3](https://raw.githubusercontent.com/username-anda/backend-tes/main/images/mockup3.png)
+![Warframe/Mockup 3](https://raw.githubusercontent.com/darojatajat62/backend-tes/main/images/mockup3.png)
 
 ---
 
