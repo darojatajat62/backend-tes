@@ -1,4 +1,3 @@
-// src/schemas/auth.schema.js
 const { z } = require('zod');
 
 const loginSchema = z.object({

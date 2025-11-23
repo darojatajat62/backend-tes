@@ -1,4 +1,3 @@
-// src/schemas/menu.schema.js
 const { z } = require('zod');
 
 const createMenuSchema = z.object({

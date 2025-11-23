@@ -1,4 +1,3 @@
-// src/controllers/role.controller.js
 const roleService = require('../services/role.service');
 
 class RoleController {

@@ -1,4 +1,3 @@
-// src/controllers/auth.controller.js
 const authService = require('../services/auth.service');
 
 class AuthController {

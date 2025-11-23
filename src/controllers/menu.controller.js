@@ -1,4 +1,3 @@
-// src/controllers/menu.controller.js
 const menuService = require('../services/menu.service');
 
 class MenuController {

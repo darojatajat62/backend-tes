@@ -85,16 +85,22 @@ cp .env.example .env
 # NODE_ENV=development
 # PORT=3000
 
+Setup Database & Prisma
+# Generate Prisma Client
 npx prisma generate
+# Membuat tabel dan sinkronisasi schema ke database (tanpa migration file)
 npx prisma db push
-npx prisma db seed   # opsional
+# Menjalankan file seed untuk mengisi data awal database
+npx prisma db seed
 
 npm run dev
 # npm start (untuk production)
 
 
- Runnning Server
-  http://localhost:3000
+Menjalankan Server
+http://localhost:3000
 
-Dokumentasi Rest Api 
+Dokumentasi REST API
+[Dokumentasi Rest Api](https://raw.githubusercontent.com/darojatajat62/backend-tes/main/images/dokumentasi.png)
+
 http://localhost:3000/api-docs
